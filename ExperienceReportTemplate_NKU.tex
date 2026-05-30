@@ -1,0 +1,285 @@
+\documentclass[UTF8,zihao=-4,twoside]{ctexart}
+
+% =========================
+% 基础宏包
+% =========================
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{titletoc}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{makecell}
+\usepackage{longtable}
+\usepackage{lastpage}
+\usepackage{tikz}
+\usetikzlibrary{calc,arrows.meta,positioning,shapes.geometric}
+\usepackage{eso-pic}
+\usepackage{amsmath,amssymb}
+\usepackage{siunitx}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{indentfirst}
+\usepackage{enumitem}
+
+% =========================
+% 页面设置
+% =========================
+\geometry{
+    a4paper,
+    left=2.6cm,
+    right=2.6cm,
+    top=2cm,
+    bottom=2cm,
+    headheight=15pt,
+    headsep=0.6cm,
+    footskip=0.9cm
+}
+
+% =========================
+% 正文段落格式
+% =========================
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\linespread{1.35}
+
+% =========================
+% 超链接设置
+% =========================
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=black,
+    urlcolor=black
+}
+
+% =========================
+% 页眉页脚
+% =========================
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[C]{\zihao{5} 数字电子技术实验 实验报告} %奇数页页眉 
+\fancyhead[EC]{\zihao{5} 智慧消防物联网虚拟仿真实验} %偶数页页眉
+\fancyfoot[C]{\zihao{5} 第 \thepage 页\quad 共 \pageref{LastPage} 页}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% =========================
+% 标题格式设置
+% =========================
+\ctexset{
+    section = {
+        name = {},
+        number = \chinese{section},
+        format = \zihao{4}\heiti,
+        aftername = \quad,
+        beforeskip = 1.0em,
+        afterskip = 0.5em,
+        indent = 0em
+    },
+    subsection = {
+        format = \zihao{-4}\heiti,
+        beforeskip = 0.8em,
+        afterskip = 0.4em,
+        indent = 0em
+    },
+    subsubsection = {
+        format = \zihao{-4}\heiti,
+        beforeskip = 0.6em,
+        afterskip = 0.3em,
+        indent = 0em
+    }
+}
+
+\renewcommand{\thesubsection}{\arabic{section}.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\arabic{section}.\arabic{subsection}.\arabic{subsubsection}}
+
+% =========================
+% 图题、表题格式
+% =========================
+\captionsetup{
+    font={small},
+    labelfont={bf},
+    labelsep=quad,
+    justification=centering
+}
+\captionsetup[figure]{
+    name=图,
+    position=bottom
+}
+\captionsetup[table]{
+    name=表,
+    position=top
+}
+
+\counterwithin{figure}{section}
+\counterwithin{table}{section}
+\renewcommand{\thefigure}{\thesection-\arabic{figure}}
+\renewcommand{\thetable}{\thesection-\arabic{table}}
+
+% =========================
+% 表格格式
+% =========================
+\renewcommand{\arraystretch}{1}
+\setlength{\tabcolsep}{8pt}
+\newcommand{\tablefont}{\zihao{5}}
+
+% =========================
+% 文档开始
+% =========================
+\begin{document}
+\thispagestyle{empty}
+
+% =========================
+% 首页标题区（占位）
+% =========================
+\begin{center}
+    \vspace*{0cm}
+
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{picture/校名南开.png}  % 替换为你的校名图片
+    \end{figure}
+
+    {\zihao{2}\heiti 数字电子技术实验} %课程名称
+
+    \vspace{0.4cm}
+
+    {\zihao{3}\heiti 智慧消防系统} %实验名称
+
+    \vspace{0.4cm}
+
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{picture/校徽南开.png}  % 替换为你的校徽图片
+    \end{figure}
+    \vspace{0.4cm}
+
+\end{center}
+
+% =========================
+% 实验基本信息（占位）
+% =========================
+\begin{center}
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{>{\heiti}p{3cm}p{9cm}}
+实验名称： & 实验名称 \\ \cline{2-2}
+姓\qquad 名： & 你的姓名 \\ \cline{2-2}
+学\qquad 号： & 你的学号 \\ \cline{2-2}
+实验日期： & 年 月 日 \\ \cline{2-2}
+\end{tabular}
+\end{center}
+
+\vspace{0.6cm}
+\setcounter{page}{0}
+\clearpage
+
+% 如果需要目录，对“\tableofcontents”前加注释
+\tableofcontents
+\newpage
+
+% =========================
+% 正文（内容为占位符）
+% =========================
+
+\section{实验目的}
+% 在此填写实验目的
+
+\section{实验流程概述}
+\subsection{实验平台登录}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{picture/example.jpg}
+    \caption{可爱的37} %示意图标题
+    \label{fig:example}
+\end{figure}
+
+\subsection{实验总体结构}
+
+%编号列
+\subsection{实验流程}
+\begin{enumerate}[label=\arabic*. ,leftmargin=2.8em]
+    \item 第一步
+    \item 第二步
+    \item 第三步
+\end{enumerate}
+
+%无编号列
+\subsection{实验设备}
+\begin{itemize}[leftmargin=2.8em]
+    \item 设备1
+    \item 设备2
+    \item 设备3
+\end{itemize}
+
+\clearpage %分页
+
+\section{感知层无线传感节点虚拟设计实验}
+\subsection{无线传感节点组成}
+
+\subsection{基于某通信方式的传感节点设计}
+
+%同行两图
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{picture/example_a.jpg}
+        \caption{子图A}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{picture/example_b.png}
+        \caption{子图B}
+    \end{subfigure}
+    \caption{主图标题}
+    \label{fig:example-subfigure}
+\end{figure}
+
+%示例表格
+\subsection{其他无线传感节点自主设计}
+\begin{table}[H]
+\centering
+\caption{示例表格}
+\label{tab:example}
+\begin{tabularx}{\textwidth}{c c X c c}
+\toprule
+列1 & 列2 & 列3 & 列4 & 列5 \\
+\midrule
+数据1 & 数据2 & 数据3 & 数据4 & 数据5 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsubsection{三级标题}
+
+\section{结论}
+
+\clearpage
+
+\appendix
+\section{附录示例：代码或数据}
+
+\subsection{代码示例}
+\begin{verbatim}
+import numpy as np
+import matplotlib.pyplot as plt
+# 示例代码
+def example_function(x):
+    return np.sin(x) + np.cos(x)
+x = np.linspace(0, 10, 100)
+y = example_function(x)
+plt.plot(x, y)
+plt.title('示例函数图') 
+\end{verbatim}
+
+\end{document}
