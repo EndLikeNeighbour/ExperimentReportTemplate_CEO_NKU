@@ -26,7 +26,7 @@
 
 ## 效果预览
 
-编译后效果见 [ExperienceReportTemplate_NKU.pdf](ExperienceReportTemplate_NKU.pdf)，大致结构如下：
+编译后效果见 [ExperimentReportTemplate_NKU.pdf](ExperimentReportTemplate_NKU.pdf)，大致结构如下：
 
 ```
 ┌─────────────────────────────────────┐
@@ -70,7 +70,7 @@
 #### 1. 下载项目
 
 ```bash
-git clone https://github.com/<你的用户名>/<仓库名>.git
+git clone https://github.com/EndLikeNeighbour/ExperimentReportTemplate_CEO_NKU.git
 # 或直接点击页面上的 "Code" → "Download ZIP"
 ```
 
@@ -289,4 +289,4 @@ tlmgr update --all
 
 ---
 
-*如果有任何问题或建议，欢迎提交 [Issue](https://github.com/<你的用户名>/<仓库名>/issues) 或 Pull Request。*
+*如果有任何问题或建议，欢迎提交 [Issue](https://github.com/EndLikeNeighbour/ExperimentReportTemplate_CEO_NKU/issues) 或 Pull Request。*
