@@ -30,24 +30,24 @@
 
 ```
 ┌─────────────────────────────────────┐
-│         南开大学 校名 + 校徽          │  ← 封面页
-│        课程名称 / 实验名称             │
-│        姓名 / 学号 / 日期             │
+│         南开大学 校名 + 校徽         │  ← 封面页
+│        课程名称 / 实验名称           │
+│        姓名 / 学号 / 日期            │
 ├─────────────────────────────────────┤
-│              目  录                   │
+│              目  录                 │
 ├─────────────────────────────────────┤
 │  1. 实验目的                         │
-│  2. 实验流程概述                      │
-│    2.1 实验平台登录                   │
-│    2.2 实验总体结构                   │
+│  2. 实验流程概述                     │
+│    2.1 实验平台登录                  │
+│    2.2 实验总体结构                  │
 │    2.3 实验流程                      │
 │    2.4 实验设备                      │
 │  3. 感知层无线传感节点虚拟设计实验     │
 │    3.1 无线传感节点组成               │
 │    3.2 基于某通信方式的传感节点设计    │
-│    3.3 其他无线传感节点自主设计        │
-│  4. 结论                             │
-│  附录 A. 附录示例：代码或数据          │
+│    3.3 其他无线传感节点自主设计       │
+│  4. 结论                            │
+│  附录 A. 附录示例：代码或数据         │
 └─────────────────────────────────────┘
 ```
 
@@ -78,8 +78,8 @@ git clone https://github.com/EndLikeNeighbour/ExperimentReportTemplate_CEO_NKU.g
 
 ```
 .
-├── ExperienceReportTemplate_NKU.tex   # 主模板文件（你编辑这个）
-├── ExperienceReportTemplate_NKU.pdf   # 编译后的示例 PDF
+├── ExperientReportTemplate_NKU.tex   # 主模板文件（你编辑这个）
+├── ExperientReportTemplate_NKU.pdf   # 编译后的示例 PDF
 ├── picture/                           # 存放图片的文件夹
 │   ├── 校名南开.png                   # 校名图片（封面用）
 │   ├── 校徽南开.png                   # 校徽图片（封面用）
@@ -98,8 +98,8 @@ git clone https://github.com/EndLikeNeighbour/ExperimentReportTemplate_CEO_NKU.g
 cd 南开大学实验报告模板
 
 # 编译（需要编译两次以确保目录和引用正确）
-xelatex ExperienceReportTemplate_NKU.tex
-xelatex ExperienceReportTemplate_NKU.tex
+xelatex ExperientReportTemplate_NKU.tex
+xelatex ExperientReportTemplate_NKU.tex
 ```
 
 > 模板使用 UTF-8 编码 + `xelatex` 引擎，**必须使用 `xelatex` 编译**，不支持 `pdflatex`。
@@ -147,7 +147,7 @@ xelatex ExperienceReportTemplate_NKU.tex
 
 ### 修改封面信息
 
-在 `ExperienceReportTemplate_NKU.tex` 中找到以下位置进行修改：
+在 `ExperientReportTemplate_NKU.tex` 中找到以下位置进行修改：
 
 ```latex
 {\zihao{2}\heiti 数字电子技术实验}       % ← 改这里：课程名称
@@ -239,7 +239,7 @@ print("Hello, NKU!")
 | 子图并列 | 使用 `subcaption` 宏包，支持多图并排 |
 | 数学公式 | 加载 `amsmath`、`amssymb`，支持行内/行间公式 |
 | 代码展示 | 使用 `verbatim` 环境展示代码 |
-| 超链接 | 目录、引用可点击跳转（打印时不可见） |
+| 超链接 | 目录、引用可点击跳转 |
 
 ---
 
